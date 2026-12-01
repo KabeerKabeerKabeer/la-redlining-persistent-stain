@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+census_shapes/
+*.shp
+*.dbf
+*.shx
+*.prj
+.DS_Store
